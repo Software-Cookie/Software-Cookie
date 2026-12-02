@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 100 100" width="256" height="256" role="img" aria-label="TopCoders logo">
+<title>TopCoders</title>
+<style>
+  .tb{transform-box:fill-box;transform-origin:center}
+  .tw{animation:tw 2.6s ease-in-out infinite}@keyframes tw{50%{transform:scale(.7) rotate(45deg);opacity:.75}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="t-topcoders" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5b67e8"/><stop offset="1" stop-color="#7a58e0"/></linearGradient></defs>
+<rect width="100" height="100" rx="24" fill="url(#t-topcoders)"/><rect x=".75" y=".75" width="98.5" height="98.5" rx="23.5" fill="none" stroke="#fff" stroke-opacity=".14" stroke-width="1.5"/>
+      <path d="M21 31h34M38 31v40" stroke="#fff" stroke-width="8.5" stroke-linecap="round" fill="none"/>
+      <path d="M74 40.25A17.5 17.5 0 1 0 74 69.75" stroke="#fff" stroke-width="8.5" stroke-linecap="round" fill="none"/>
+      <path class="tw tb" d="M79 14l3 6.75 6.75 3-6.75 3-3 6.75-3-6.75-6.75-3 6.75-3z" fill="#f5b04a"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 100 100" width="256" height="256" role="img" aria-label="Ninth Bar logo">
+<title>Ninth Bar</title>
+<style>
+  .tb{transform-box:fill-box;transform-origin:center}
+  .steam path{fill:none;stroke:#e6bd7c;stroke-width:4;stroke-linecap:round;animation:steam 2.4s ease-in-out infinite}
+      @keyframes steam{0%{opacity:0;transform:translateY(6px)}40%{opacity:1}100%{opacity:0;transform:translateY(-7px)}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="t-cafe" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5f3e2b"/><stop offset="1" stop-color="#24150d"/></linearGradient></defs>
+<rect width="100" height="100" rx="24" fill="url(#t-cafe)"/><rect x=".75" y=".75" width="98.5" height="98.5" rx="23.5" fill="none" stroke="#fff" stroke-opacity=".14" stroke-width="1.5"/>
+      <g class="steam"><path d="M40 35c-5-5 5-9 0-15"/><path d="M50 33c-5-5 5-9 0-15" style="animation-delay:.7s"/><path d="M60 35c-5-5 5-9 0-15" style="animation-delay:1.4s"/></g>
+      <path d="M25 43h46v17a18 18 0 0 1-18 18h-10a18 18 0 0 1-18-18z" fill="#f4e8d6"/>
+      <path d="M71 48h3a8.5 8.5 0 0 1 0 17h-5" fill="none" stroke="#f4e8d6" stroke-width="5"/>
+      <path d="M19 85h58" stroke="#c98a45" stroke-width="5" stroke-linecap="round"/>
+      <text x="48" y="69" text-anchor="middle" font-size="24" font-weight="800" fill="#24150d" font-family="Georgia, 'Times New Roman', serif">9</text>
+</svg>

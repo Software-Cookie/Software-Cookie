@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 100 100" width="256" height="256" role="img" aria-label="OpenMesh Gateway logo">
+<title>OpenMesh Gateway</title>
+<style>
+  .tb{transform-box:fill-box;transform-origin:center}
+  @media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="t-openmesh" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#163d78"/><stop offset="1" stop-color="#0b1f3a"/></linearGradient></defs>
+<rect width="100" height="100" rx="24" fill="url(#t-openmesh)"/><rect x=".75" y=".75" width="98.5" height="98.5" rx="23.5" fill="none" stroke="#fff" stroke-opacity=".14" stroke-width="1.5"/>
+      <path id="e1-openmesh" d="M31 34L50 69" stroke="#fff" stroke-width="5" fill="none"/>
+      <path id="e2-openmesh" d="M69 34L50 69" stroke="#fff" stroke-width="5" fill="none"/>
+      <path id="e3-openmesh" d="M31 34H69" stroke="#fff" stroke-width="5" fill="none"/>
+      <circle r="3.6" fill="#93c5fd"><animateMotion dur="1.8s" begin="0s" repeatCount="indefinite"><mpath href="#e1-openmesh" xlink:href="#e1-openmesh"/></animateMotion></circle><circle r="3.6" fill="#93c5fd"><animateMotion dur="1.8s" begin="0.6s" repeatCount="indefinite"><mpath href="#e2-openmesh" xlink:href="#e2-openmesh"/></animateMotion></circle><circle r="3.6" fill="#93c5fd"><animateMotion dur="1.8s" begin="1.2s" repeatCount="indefinite"><mpath href="#e3-openmesh" xlink:href="#e3-openmesh"/></animateMotion></circle>
+      <circle cx="31" cy="34" r="9.4" fill="#fff"/><circle cx="69" cy="34" r="9.4" fill="#fff"/>
+      <circle cx="50" cy="69" r="11" fill="#3b82f6" stroke="#fff" stroke-width="2.5"/>
+</svg>
