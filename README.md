@@ -20,9 +20,9 @@
 
 ### About
 
-I'm a Lead Software Engineer at **Stackly**, where I lead a 12-member backend team building the **ONE Enterprise Cloud Platform** (HRMS, ERP, CRM and Finance) and own platform administration and access control (RBAC).
+I'm a Software Engineer , where Im building the **Tarnvel**
 
-- I build backend systems with **Java and Spring Boot**, and I like proving they are correct: chaos tests, fault injection, benchmarks
+- I build backend systems with **Java and Spring Boot, Python**, and I like proving they are correct: chaos tests, fault injection, benchmarks
 - Outside work I write the hard parts from scratch: a **Raft** database, a **search engine**, a **payments saga** platform
 - Lately: agentic **RAG**, **MCP** servers and companies run by **AI agents**
 - Long-time competitive programmer, sharpening problem solving every week
